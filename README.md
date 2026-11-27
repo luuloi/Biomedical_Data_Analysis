@@ -4,7 +4,7 @@
 [**00. Giới thiệu môn học Phân tích dữ liệu chuyên biệt [Loi] - 05/11/2025; ROOM I91**](Lecture_00/)
 - [PDF](Lecture_00/Lecture_00_Data_Science_Introduction_2025Nov05.pdf)
 - [Youtube: Xét nghiệm gen hay xem bói 4.0?](https://www.youtube.com/watch?v=Qac1Bd8V8_I)
-- [Homework](Lecture_00/Bai_Tap_00.pdf)
+- [Homework 00](Lecture_00/Bai_Tap_00.pdf)
 
 [**01. Feature Selection in Machine Learning for BioMedical Data [Loi] - 07/11/2025; ROOM I91**](Lecture_01/)
 - [Feature Selection](Lecture_01/Lecture01_FeatureSelection.pdf)
