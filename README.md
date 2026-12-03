@@ -1,12 +1,12 @@
 ### Môn "Phân Tích Dữ Liệu Chuyên Biệt" khóa K34, Cao Học Khoa Học Dữ Liệu - HCMUS, tại 227 Nguyễn Văn Cừ Q5 TPHCM
 # Module I: Phân Tích Dữ Liệu Y Sinh - Biomedical Data Analysis
 
-[**00. Giới thiệu môn học Phân tích dữ liệu chuyên biệt [Loi] - 05/11/2025; ROOM I91**](Lecture_00/)
+[**00. Giới thiệu môn học Phân tích dữ liệu chuyên biệt [Loi] - 25/11/2026; ROOM I33**](Lecture_00/)
 - [PDF](Lecture_00/Lecture_00_Data_Science_Introduction_2025Nov05.pdf)
 - [Youtube: Xét nghiệm gen hay xem bói 4.0?](https://www.youtube.com/watch?v=Qac1Bd8V8_I)
 - [Homework 00](Lecture_00/Bai_Tap_00.pdf)
 
-[**01. Feature Selection in Machine Learning for BioMedical Data [Loi] - 07/11/2025; ROOM I91**](Lecture_01/)
+[**01. Feature Selection in Machine Learning for Bio-Medical Data [Loi] - 02/12/2026; ROOM I33**](Lecture_01/)
 - [Feature Selection](Lecture_01/Lecture01_FeatureSelection.pdf)
 - [Introduction to GWAS](Lecture_01/Introduction_to_GWAS.pdf)
 - Exercises:
@@ -14,23 +14,23 @@
     - [Dataset 2: Cleveland Heart Disease](Dataset/Cleveland_Clinic_Heart_Disease_Dataset.csv)
     - [Dataset 3: Breast cancer gene expression - CuMiDa](https://www.kaggle.com/datasets/brunogrisci/breast-cancer-gene-expression-cumida)
 
-[**02. Filter Methods for Feature Selection [Loi] - 08/11/2025; ROOM I.11b**](Lecture_02/)
+[**02. Filter Methods for Feature Selection [Loi] - 08/11/2026; ROOM I33**](Lecture_02/)
 - [PDF](Lecture_02/Lecture02_Filter_Methods.pdf)
 
-[**03. Embedded Methods (Lasso) for Feature Selection [Loi] - 08/11/2025; ROOM I.11b**](Lecture_03/)
+[**03. Embedded Methods (Lasso) for Feature Selection [Loi] - 08/11/2026; ROOM I33**](Lecture_03/)
 - [PDF](Lecture_03/Lecture03_Embedded_Methods.pdf)
 - [Lasso in python](https://medium.com/@lomashbhuva/lasso-regression-l1-regularization-explained-with-practical-examples-a2560a784af2)
 - [Exercise 1](https://www.kaggle.com/code/tilii7/modeling-stroke-dataset-with-lasso-regression/input)
 - [Exercise 2](https://www.kaggle.com/code/galibce003/ridge-lasso-elastic-net-diabetes-dataset/notebook)
 
-[**04. Foundation of Information Theory [Loi] - 18PM 12/11/2025; ROOM I.91**](Lecture_04/)
+[**04. Foundation of Information Theory [Loi] - 18PM 12/11/2025; ROOM I33**](Lecture_04/)
 - [PDF](Lecture_04/Lecture04_Foundation_Information_Theory.pdf)
 
-[**05. Embedded Methods (Feature Importance using Random Forest) for Feature Selection [Loi, Thiên] - 18PM 14/11/2025; ROOM I.91**](Lecture_05/)
+[**05. Embedded Methods (Feature Importance using Random Forest) for Feature Selection [Loi, Thiên] - 18PM 14/11/2025; ROOM I33**](Lecture_05/)
 - [PDF](https://github.com/luuloi/Biomedical_Data_Analysis/blob/main/Lecture_05/Lecture05_Embedded_Methods_FI_RandomForest.pdf)
 - [COVID-19 servere detection and COMER_score](https://github.com/luuloi/Biomedical_Data_Analysis/blob/main/Lecture_05/COMER_V3.0.pdf)
 
-[**06. Logistic Regression and Odds Ratio [Loi] - 14PM 15/11/2025; ROOM I.11b**](Lecture_06/)
+[**06. Logistic Regression and Odds Ratio [Loi] - 14PM 15/11/2025; ROOM I33**](Lecture_06/)
 - [PDF](Lecture_06/Lecture06_Logistic_Regression.pdf)
 - [How to Calculate Odds Ratios in Logistic Regression Model in R](https://www.statology.org/r-logistic-regression-odds-ratio/)
 - [Exercise 1](https://www.ahajournals.org/doi/10.1161/circulationaha.106.682658)
@@ -38,13 +38,12 @@
 - [Exercise 3](https://www.kaggle.com/datasets/captainozlem/framingham-chd-preprocessed-data)
 - [Generate Odds Ratio plots from logistic regression models.](https://craig-parylo.github.io/plotor/)
 
-[**07. An introudction to Interpretable Machine Learning [Loi, Quan, Cong] - 14PM 15/11/2025; ROOM I.11b**](Lecture_07/)
+[**07. An introudction to Interpretable Machine Learning [Loi] - 14PM 15/11/2025; ROOM I33**](Lecture_07/)
 - [PDF](Lecture_07/Lecture07_Interpretable_Machine_Learning.pdf)
-- [Classfification of Endometrial Cancer subtypes using DNA methylation](Lecture_07/)
-- [Fetal micro-deletion: simulation and detection in NIPT](Lecture_07/)
-- Cần tuyển 1 bạn cao học làm đề tài tốt nghiệp về NIPT: liên hệ Zalo 0901802182
+- [Classfification of Endometrial Cancer subtypes using DNA methylation [Quan]](Lecture_07/)
+- [Fetal micro-deletion: simulation and detection in NIPT [Phuc]](Lecture_07/)
 
-[**08. An introduction to explainable AI (XAI) with Shapley values [Thanh, Loi] - 18PM 19/11/2025; ROOM I.91**](Lecture_08/)
+[**08. An introduction to explainable AI (XAI) with Shapley values [Thanh, Loi] - 18PM 19/11/2025; ROOM I33**](Lecture_08/)
 - [XAI-Linear Explainer](Lecture_08/XAI.pptx)
 - [XAI-Tree SHAP](Lecture_08/XAI3.pptx)
 - [XAI-Gradient Explainer](Lecture_08/XAI2.pptx)
@@ -52,7 +51,7 @@
 - [Bài tập Kernel, Linenear và Tree Explainer](Lecture_08/diabetes_XAI.ipynb)
 - [Bài tập Gradient XAI](Lecture_08/xray_XAI.ipynb)
 
-[**09. Deep Learning and Feature Visualization [Han, Phi, Loi] - 18PM 21/11/2025; ROOM I.91**](Lecture_09/)
+[**09. Deep Learning and Feature Visualization [Han, Loi] - 18PM 21/11/2025; ROOM I.91**](Lecture_09/)
 - [PDF](Lecture_09/)
 - Cần tuyển 2 bạn cao học làm đề tài tốt nghiệp về hình ảnh HE ung thư tuyền liệt tuyến và MRI/CT đột quỵ: liên hệ Zalo 0901802182
 
@@ -70,11 +69,10 @@
 - [Exercise 3](Lecture_11/code/03_spatial_autocorrelation_nsclc.ipynb)
 - [Example Data](Lecture_11/data/)
 
-[**12. Large Language Model/Agents in genetic variant classification  [Hong, Loi] - 3PM 29/11/2025; ROOM I.11b**](Lecture_12/)
+[**12. Large Language Model/Agents in genetic variant classification  [Hong, Loi] - 3PM 29/11/2025; ROOM I33**](Lecture_12/)
 - [PDF](Lecture_12/Lecture_12_LLM_Agents_in_genetic_variant_classification.pdf)
 - [DeepVAA](https://huggingface.co/spaces/ongxuanhong/deepvaa-acmg-reports)
 - [Report](Lecture_12/DeepVAA_ACMG_Reports.pdf)
-- Cần tuyển 2 bạn cao học làm đề tài tốt nghiệp về ngôn ngữ lớn/Agents: liên hệ Zalo 0901802182
 
 [**13. Course Review  [Loi] - 4PM 29/11/2025; ROOM I.11b**](Lecture_13/)
 - [PDF](Lecture_13/)
